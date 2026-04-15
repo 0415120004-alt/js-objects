@@ -11,11 +11,12 @@ function processForm() {
     // TODO: Create a newUser object that has all the user's info from the form
 let newUser = {
     name : document.getElementById("name").value,
-    email: document.getElementById("email").value
-    birthdate: document.getElementById("birthdate").value
-    favColor:document.getElementById("favColor").value
+    email: document.getElementById("email").value,
+    birthdate: document.getElementById("birthdate").value,
+    favColor:document.getElementById("favColor").value,
 }
     // TODO: Call the addUser function and pass the newUser object as a parameter
+    addUser(newUser);
 }
 
 function addUser(user) {
@@ -26,6 +27,7 @@ function addUser(user) {
     // Create a heading for the user's name
     let name = document.createElement("h2");
     // TODO: Set the text using the object data
+    name.innerText= user.name;
     div.appendChild(name); // Add the heading to the div
 
     // Create a paragraph for the user's email
